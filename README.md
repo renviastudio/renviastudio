@@ -2,8 +2,6 @@
 
 I design and build interfaces for shops, trips, and reading rooms. The pages are HTML, styled with Tailwind CSS or plain CSS, and they run in the browser. Some are Persian and right to left. Some are both Persian and English.
 
-<p dir="rtl">طراح رابط در <bdi>Renvia Studio</bdi>، تهران. صفحه‌های ایستا، فارسی و انگلیسی.</p>
-
 ## Selected work
 
 **[Lamiz](https://renviastudio.github.io/Lamiz/)** · [source](https://github.com/renviastudio/Lamiz)
